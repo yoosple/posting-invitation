@@ -21,6 +21,6 @@ https://GitHub아이디.github.io/저장소이름/
 
 ## 참고
 
-- GitHub Pages는 PHP를 실행하지 않으므로 모든 파일은 HTML, CSS, JavaScript로 구성되어 있습니다.
+- GitHub Pages의 모든 파일은 HTML, CSS, JavaScript로 구성되어 있습니다.
 - 계좌번호 등 개인정보가 포함된 페이지는 공개 웹페이지라는 점을 고려하세요.
 - 카카오톡 공유 미리보기 이미지는 실제 JPG/PNG 파일로 교체하는 것이 좋습니다.
